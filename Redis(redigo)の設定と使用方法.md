@@ -5,7 +5,6 @@
 2. sudo systemctl start redis-server
 (ローカルで実行する時(Mac)：redis-server /usr/local/etc/redis.conf)
 3. redis-cli → CONFIG SET loglevel "debug" でログレベル変更
-4. 
 
 ## コード側
 1. encoding/json, github.com/garyburd/redigo/redisを
